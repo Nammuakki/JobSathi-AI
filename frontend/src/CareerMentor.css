@@ -1,0 +1,950 @@
+
+/* =========================================
+   JOBSATHI AI — CAREER MENTOR
+   Complete Premium UI
+========================================= */
+
+.mentor-page {
+  --mentor-primary: #635bdb;
+  --mentor-primary-dark: #5148c5;
+  --mentor-accent: #17a889;
+  --mentor-text: #20243a;
+  --mentor-muted: #778096;
+  --mentor-border: #e9eaf2;
+  --mentor-surface: #ffffff;
+  --mentor-soft: #f6f7fc;
+
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 26px;
+  color: var(--mentor-text);
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.mentor-page *,
+.mentor-page *::before,
+.mentor-page *::after {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.mentor-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.mentor-back,
+.mentor-clear {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 1px solid var(--mentor-border);
+  border-radius: 10px;
+  background: var(--mentor-surface);
+  color: var(--mentor-text);
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.mentor-back:hover,
+.mentor-clear:hover:not(:disabled) {
+  border-color: var(--mentor-primary);
+  color: var(--mentor-primary);
+  background: #f8f7ff;
+}
+
+.mentor-clear:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.mentor-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-right: auto;
+}
+
+.mentor-heading-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #655ee2, #8b72e9);
+  color: white;
+}
+
+.mentor-heading h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.mentor-heading p {
+  margin: 5px 0 0;
+  color: var(--mentor-muted);
+  font-size: 12px;
+}
+
+/* =========================================
+   TOOLBAR
+========================================= */
+
+.mentor-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 16px 19px;
+  margin-bottom: 22px;
+  border: 1px solid var(--mentor-border);
+  border-radius: 14px;
+  background: var(--mentor-surface);
+}
+
+.mentor-language {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mentor-language label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--mentor-muted);
+}
+
+.mentor-language select,
+.mentor-field input,
+.mentor-field select {
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--mentor-border);
+  border-radius: 9px;
+  outline: none;
+  background: white;
+  color: var(--mentor-text);
+  font: inherit;
+  font-size: 13px;
+}
+
+.mentor-language select {
+  width: 145px;
+}
+
+.mentor-language select:focus,
+.mentor-field input:focus,
+.mentor-field select:focus {
+  border-color: var(--mentor-primary);
+  box-shadow: 0 0 0 3px rgba(99, 91, 219, 0.09);
+}
+
+.mentor-profile-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 40px;
+  padding: 9px 14px;
+  border: 1px solid #e3e1fb;
+  border-radius: 9px;
+  background: #f7f6ff;
+  color: var(--mentor-primary);
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.mentor-chevron-open {
+  transform: rotate(180deg);
+}
+
+.mentor-profile-toggle svg {
+  transition: transform 0.2s ease;
+}
+
+/* =========================================
+   CAREER PROFILE
+========================================= */
+
+.mentor-profile-panel {
+  padding: 22px;
+  margin-bottom: 22px;
+  border: 1px solid var(--mentor-border);
+  border-radius: 16px;
+  background: white;
+}
+
+.mentor-profile-title h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.mentor-profile-title p {
+  margin: 6px 0 18px;
+  color: var(--mentor-muted);
+  font-size: 12px;
+}
+
+.mentor-profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.mentor-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.mentor-field label {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* =========================================
+   LEARNING TRACKER
+========================================= */
+
+.mentor-progress-panel {
+  padding: 25px;
+  margin: 0 0 24px;
+  border: 1px solid var(--mentor-border);
+  border-radius: 17px;
+  background: white;
+  box-shadow: 0 3px 14px rgba(34, 39, 75, 0.035);
+}
+
+.mentor-progress-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.mentor-progress-eyebrow {
+  color: var(--mentor-primary);
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 1.4px;
+}
+
+.mentor-progress-heading h3 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 8px 0 5px;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.mentor-progress-heading h3 svg {
+  color: var(--mentor-primary);
+}
+
+.mentor-progress-heading p {
+  margin: 0;
+  color: var(--mentor-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.mentor-reset-progress {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 8px 12px;
+  border: 1px solid var(--mentor-border);
+  border-radius: 9px;
+  background: white;
+  color: var(--mentor-muted);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.mentor-reset-progress:hover:not(:disabled) {
+  color: #d34b61;
+  border-color: #f0c4cc;
+  background: #fff8f9;
+}
+
+.mentor-reset-progress:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.mentor-progress-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+  margin-bottom: 19px;
+}
+
+.mentor-progress-stats > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  border: 1px solid var(--mentor-border);
+  border-radius: 12px;
+  background: var(--mentor-soft);
+}
+
+.mentor-progress-stats strong {
+  font-size: 24px;
+  font-weight: 850;
+  letter-spacing: -0.7px;
+}
+
+.mentor-progress-stats span {
+  color: var(--mentor-muted);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.mentor-progress-track {
+  width: 100%;
+  height: 9px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #ececf4;
+}
+
+.mentor-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #655ee2, #21b795);
+  transition: width 0.35s ease;
+}
+
+.mentor-progress-success {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px;
+  margin-top: 15px;
+  border-radius: 10px;
+  background: #eaf8f3;
+  color: #16876d;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.mentor-days-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 23px;
+}
+
+.mentor-day-card {
+  min-width: 0;
+  min-height: 137px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 15px;
+  border: 1px solid var(--mentor-border);
+  border-radius: 12px;
+  background: white;
+  transition: 0.2s ease;
+}
+
+.mentor-day-card:hover {
+  border-color: #c9c4fa;
+  box-shadow: 0 4px 14px rgba(99, 91, 219, 0.07);
+  transform: translateY(-2px);
+}
+
+.mentor-day-completed {
+  border-color: #a8dfce;
+  background: #f5fcf9;
+}
+
+.mentor-day-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.mentor-day-number {
+  color: var(--mentor-primary);
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 1px;
+}
+
+.mentor-day-info strong {
+  font-size: 12px;
+  line-height: 1.55;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+}
+
+.mentor-day-toggle {
+  width: 100%;
+  min-height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px;
+  border: 1px solid var(--mentor-border);
+  border-radius: 8px;
+  background: white;
+  color: var(--mentor-muted);
+  font-size: 10px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.mentor-day-toggle:hover {
+  border-color: var(--mentor-primary);
+  color: var(--mentor-primary);
+}
+
+.mentor-day-completed .mentor-day-toggle {
+  border-color: #20a77a;
+  background: #20a77a;
+  color: white;
+}
+
+/* =========================================
+   CHAT CONTAINER
+========================================= */
+
+.mentor-chat-container {
+  width: 100%;
+  min-width: 0;
+  min-height: 590px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--mentor-border);
+  border-radius: 17px;
+  background: white;
+  box-shadow: 0 3px 14px rgba(34, 39, 75, 0.035);
+}
+
+/* =========================================
+   WELCOME SCREEN
+========================================= */
+
+.mentor-welcome {
+  width: 100%;
+  max-width: 780px;
+  min-height: 455px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  padding: 42px 25px;
+  text-align: center;
+}
+
+.mentor-welcome-icon {
+  width: 68px;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #655ee2, #9276e8);
+  color: white;
+  box-shadow: 0 9px 25px rgba(99, 91, 219, 0.2);
+}
+
+.mentor-welcome h2 {
+  margin: 0 0 10px;
+  font-size: clamp(23px, 3vw, 29px);
+  line-height: 1.3;
+  font-weight: 850;
+  letter-spacing: -0.8px;
+}
+
+.mentor-welcome > p {
+  max-width: 510px;
+  margin: 0;
+  color: var(--mentor-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.mentor-suggestions {
+  width: 100%;
+  max-width: 620px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 28px;
+  text-align: left;
+}
+
+.mentor-suggestions h4 {
+  margin: 0 0 3px;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--mentor-muted);
+}
+
+.mentor-suggestions button {
+  width: 100%;
+  min-height: 49px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 15px;
+  border: 1px solid var(--mentor-border);
+  border-radius: 10px;
+  background: #fafaff;
+  color: var(--mentor-text);
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.mentor-suggestions button svg {
+  flex-shrink: 0;
+  color: var(--mentor-primary);
+}
+
+.mentor-suggestions button:hover:not(:disabled) {
+  border-color: #bcb6f5;
+  background: #f4f2ff;
+  transform: translateX(3px);
+}
+
+.mentor-suggestions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   CHAT MESSAGES
+========================================= */
+
+.mentor-messages {
+  width: 100%;
+  min-height: 410px;
+  max-height: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  overflow-y: auto;
+  padding: 26px;
+}
+
+.mentor-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+}
+
+.mentor-user-message {
+  flex-direction: row-reverse;
+}
+
+.mentor-avatar {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  background: #eeedff;
+  color: var(--mentor-primary);
+}
+
+.mentor-user-message .mentor-avatar {
+  background: #e8f7f2;
+  color: #168b70;
+}
+
+.mentor-message-content {
+  max-width: 82%;
+  min-width: 0;
+}
+
+.mentor-message-label {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--mentor-muted);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.mentor-user-message .mentor-message-label {
+  text-align: right;
+}
+
+.mentor-message-text {
+  padding: 14px 16px;
+  border: 1px solid var(--mentor-border);
+  border-radius: 4px 14px 14px 14px;
+  background: #f7f7fc;
+  color: var(--mentor-text);
+  font-size: 13px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.mentor-user-message .mentor-message-text {
+  border: 1px solid #e0dcff;
+  border-radius: 14px 4px 14px 14px;
+  background: #f1efff;
+}
+
+.mentor-loading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 15px;
+  border-radius: 10px;
+  background: #f7f7fc;
+  color: var(--mentor-muted);
+  font-size: 12px;
+}
+
+.mentor-spin {
+  animation: mentor-spin 1s linear infinite;
+}
+
+@keyframes mentor-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   ERROR
+========================================= */
+
+.mentor-error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 15px;
+  margin: 0 20px 12px;
+  border: 1px solid #f2c7ce;
+  border-radius: 9px;
+  background: #fff5f6;
+  color: #b43c51;
+  font-size: 12px;
+}
+
+.mentor-error button {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+/* =========================================
+   MESSAGE COMPOSER
+========================================= */
+
+.mentor-composer {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  padding: 16px 20px;
+  margin-top: auto;
+  border-top: 1px solid var(--mentor-border);
+  background: white;
+}
+
+.mentor-composer textarea {
+  flex: 1;
+  min-width: 0;
+  min-height: 49px;
+  max-height: 130px;
+  resize: vertical;
+  padding: 13px 15px;
+  border: 1px solid var(--mentor-border);
+  border-radius: 11px;
+  outline: none;
+  background: #fafaff;
+  color: var(--mentor-text);
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.mentor-composer textarea:focus {
+  border-color: var(--mentor-primary);
+  box-shadow: 0 0 0 3px rgba(99, 91, 219, 0.08);
+}
+
+.mentor-composer textarea::placeholder {
+  color: #9a9fb0;
+}
+
+.mentor-send {
+  width: 49px;
+  height: 49px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 11px;
+  background: var(--mentor-primary);
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.mentor-send:hover:not(:disabled) {
+  background: var(--mentor-primary-dark);
+  transform: translateY(-2px);
+}
+
+.mentor-send:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.mentor-disclaimer {
+  margin: 0;
+  padding: 0 15px 15px;
+  color: var(--mentor-muted);
+  font-size: 10px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 950px) {
+  .mentor-page {
+    padding: 20px;
+  }
+
+  .mentor-days-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .mentor-page {
+    padding: 13px;
+  }
+
+  .mentor-header {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .mentor-heading {
+    order: -1;
+    width: 100%;
+  }
+
+  .mentor-heading h2 {
+    font-size: 19px;
+  }
+
+  .mentor-heading-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .mentor-back,
+  .mentor-clear {
+    min-height: 37px;
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+
+  .mentor-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 14px;
+  }
+
+  .mentor-language {
+    justify-content: space-between;
+  }
+
+  .mentor-language select {
+    width: 145px;
+  }
+
+  .mentor-profile-toggle {
+    width: 100%;
+  }
+
+  .mentor-profile-panel {
+    padding: 15px;
+  }
+
+  .mentor-profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mentor-progress-panel {
+    padding: 16px;
+  }
+
+  .mentor-progress-heading {
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .mentor-progress-heading h3 {
+    font-size: 16px;
+  }
+
+  .mentor-progress-heading p {
+    font-size: 11px;
+  }
+
+  .mentor-reset-progress {
+    padding: 8px;
+    font-size: 10px;
+  }
+
+  .mentor-progress-stats {
+    gap: 7px;
+  }
+
+  .mentor-progress-stats > div {
+    padding: 11px 8px;
+  }
+
+  .mentor-progress-stats strong {
+    font-size: 19px;
+  }
+
+  .mentor-progress-stats span {
+    font-size: 9px;
+  }
+
+  .mentor-days-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .mentor-day-card {
+    min-height: auto;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px;
+  }
+
+  .mentor-day-info {
+    flex: 1;
+  }
+
+  .mentor-day-toggle {
+    width: auto;
+    min-width: 110px;
+    font-size: 9px;
+  }
+
+  .mentor-chat-container {
+    min-height: 520px;
+  }
+
+  .mentor-welcome {
+    min-height: 440px;
+    padding: 30px 15px;
+  }
+
+  .mentor-welcome h2 {
+    font-size: 22px;
+  }
+
+  .mentor-welcome > p {
+    font-size: 12px;
+  }
+
+  .mentor-suggestions {
+    margin-top: 24px;
+  }
+
+  .mentor-suggestions button {
+    min-height: 48px;
+    padding: 11px;
+    font-size: 11px;
+  }
+
+  .mentor-messages {
+    min-height: 380px;
+    padding: 16px 12px;
+    gap: 17px;
+  }
+
+  .mentor-message-content {
+    max-width: 88%;
+  }
+
+  .mentor-message-text {
+    padding: 11px;
+    font-size: 12px;
+  }
+
+  .mentor-composer {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .mentor-composer textarea {
+    font-size: 12px;
+  }
+
+  .mentor-send {
+    width: 45px;
+    height: 45px;
+  }
+
+  .mentor-disclaimer {
+    font-size: 9px;
+    padding: 0 12px 12px;
+  }
+}

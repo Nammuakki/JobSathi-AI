@@ -1,0 +1,315 @@
+
+.job-portal-page {
+  min-height: 100vh;
+  padding: 32px;
+  color: #f1f5f9;
+  background: #0b1020;
+}
+
+.jp-header {
+  max-width: 1100px;
+  margin: 0 auto 28px;
+}
+
+.jp-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  margin-bottom: 26px;
+  color: #cbd5e1;
+  background: transparent;
+  border: 1px solid #29334c;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.jp-back:hover {
+  background: #18223a;
+  border-color: #6478ff;
+}
+
+.jp-title {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.jp-title-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  color: #a5b4fc;
+  background: linear-gradient(135deg, #312e81, #4338ca);
+  border-radius: 17px;
+}
+
+.jp-title h1 {
+  margin: 0 0 7px;
+  font-size: 29px;
+}
+
+.jp-title p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.jp-search-card {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 27px;
+  background: #131c31;
+  border: 1px solid #26334d;
+  border-radius: 17px;
+}
+
+.jp-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 25px;
+  color: #a5b4fc;
+}
+
+.jp-card-heading h2 {
+  margin: 0 0 6px;
+  color: #f1f5f9;
+  font-size: 19px;
+}
+
+.jp-card-heading p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.jp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 19px;
+}
+
+.jp-field label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.jp-field input,
+.jp-field select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 13px 14px;
+  color: #f1f5f9;
+  background: #0c1427;
+  border: 1px solid #34415d;
+  border-radius: 10px;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.jp-field input:focus,
+.jp-field select:focus {
+  border-color: #818cf8;
+  box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.12);
+}
+
+.jp-field input::placeholder {
+  color: #64748b;
+}
+
+.jp-field select option {
+  background: #131c31;
+}
+
+.jp-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 18px;
+}
+
+.jp-search-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 49px;
+  margin-top: 5px;
+  color: white;
+  background: linear-gradient(100deg, #4f46e5, #7c3aed);
+  border: none;
+  border-radius: 11px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.jp-search-button:hover {
+  filter: brightness(1.15);
+  transform: translateY(-1px);
+}
+
+.jp-results {
+  max-width: 1100px;
+  margin: 35px auto;
+}
+
+.jp-results-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  color: #86efac;
+}
+
+.jp-eyebrow {
+  color: #a5b4fc;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.jp-results-heading h2 {
+  margin: 7px 0;
+  color: #f8fafc;
+  font-size: 25px;
+}
+
+.jp-results-heading p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.jp-portal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.jp-portal-card {
+  padding: 22px;
+  background: #131c31;
+  border: 1px solid #26334d;
+  border-radius: 15px;
+  transition: 0.2s;
+}
+
+.jp-portal-card:hover {
+  border-color: #6478ff;
+  transform: translateY(-3px);
+}
+
+.jp-portal-logo {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  margin-bottom: 16px;
+  color: white;
+  border-radius: 12px;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.jp-portal-logo.naukri {
+  background: #4338ca;
+}
+
+.jp-portal-logo.indeed {
+  background: #2563eb;
+}
+
+.jp-portal-logo.linkedin {
+  background: #0a66c2;
+}
+
+.jp-portal-logo.foundit {
+  background: #be185d;
+}
+
+.jp-portal-card h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.jp-portal-card p {
+  margin: 0 0 19px;
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.jp-open-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #a5b4fc;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.jp-open-link:hover {
+  color: #c4b5fd;
+}
+
+.jp-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px;
+  margin-top: 20px;
+  color: #a5b4fc;
+  background: #171e3d;
+  border: 1px solid #3730a3;
+  border-radius: 13px;
+}
+
+.jp-notice svg {
+  flex-shrink: 0;
+}
+
+.jp-notice p {
+  margin: 0;
+  color: #c7d2fe;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+  .job-portal-page {
+    padding: 18px 13px;
+  }
+
+  .jp-title h1 {
+    font-size: 22px;
+  }
+
+  .jp-title p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .jp-search-card {
+    padding: 18px;
+  }
+
+  .jp-form-grid,
+  .jp-portal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .jp-results-heading h2 {
+    font-size: 21px;
+  }
+}
